@@ -1,0 +1,58 @@
+{
+  "diagramType": "LayeredBlockArchitecture",
+  "title": "系统分层架构",
+  "description": "本项目为浏览器网页与后端分离的电商系统。绘图建议：白底或浅灰底，分区用细线框，少用高饱和色块。",
+  "nodes": [
+    { "id": "layer_presentation", "label": "展现层", "type": "layer" },
+    { "id": "p1", "label": "网页界面\n（单页应用）", "parent": "layer_presentation" },
+    { "id": "p2", "label": "页面状态与路由", "parent": "layer_presentation" },
+    { "id": "p3", "label": "界面样式与组件库", "parent": "layer_presentation" },
+    { "id": "p4", "label": "请求后端接口", "parent": "layer_presentation" },
+    { "id": "p5", "label": "实时消息客户端", "parent": "layer_presentation" },
+
+    { "id": "layer_communication", "label": "通讯层", "type": "layer" },
+    { "id": "c1", "label": "网页访问协议\n（明文与加密）", "parent": "layer_communication" },
+    { "id": "c2", "label": "实时长连接", "parent": "layer_communication" },
+    { "id": "c3", "label": "跨域访问", "parent": "layer_communication" },
+    { "id": "c4", "label": "静态资源加速\n（可选）", "parent": "layer_communication" },
+
+    { "id": "layer_service", "label": "服务层", "type": "layer" },
+
+    { "id": "gateway_group", "label": "接入与路由", "parent": "layer_service", "type": "group" },
+    { "id": "g1", "label": "网站服务入口", "parent": "gateway_group" },
+    { "id": "g2", "label": "接口统一前缀", "parent": "gateway_group" },
+
+    { "id": "middleware_group", "label": "中间件与安全", "parent": "layer_service", "type": "group" },
+    { "id": "m1", "label": "登录与身份校验", "parent": "middleware_group" },
+    { "id": "m2", "label": "文件上传", "parent": "middleware_group" },
+    { "id": "m3", "label": "统一异常处理", "parent": "middleware_group" },
+
+    { "id": "cluster_group", "label": "业务模块", "parent": "layer_service", "type": "group" },
+    { "id": "bc1", "label": "用户与管理员", "parent": "cluster_group" },
+    { "id": "bc2", "label": "店铺", "parent": "cluster_group" },
+    { "id": "bc3", "label": "商品与活动", "parent": "cluster_group" },
+    { "id": "bc4", "label": "订单与售后", "parent": "cluster_group" },
+
+    { "id": "extend_group", "label": "实时与外部服务", "parent": "layer_service", "type": "group" },
+    { "id": "ex1", "label": "实时消息服务\n（独立进程）", "parent": "extend_group" },
+    { "id": "ex2", "label": "在线支付", "parent": "extend_group" },
+    { "id": "ex3", "label": "邮件通知", "parent": "extend_group" },
+
+    { "id": "config_group", "label": "运行与配置", "parent": "layer_service", "type": "group" },
+    { "id": "cfg1", "label": "环境变量配置", "parent": "config_group" },
+    { "id": "cfg2", "label": "服务端运行环境", "parent": "config_group" },
+
+    {
+      "id": "base_tech",
+      "label": "网站服务框架、数据库访问组件、加密与支付相关库等",
+      "parent": "layer_service",
+      "type": "footer_text"
+    },
+
+    { "id": "layer_data", "label": "数据层", "type": "layer" },
+    { "id": "d1", "label": "文档数据库\n（业务数据）", "shape": "cylinder", "parent": "layer_data" },
+    { "id": "d2", "label": "数据模型映射", "shape": "cylinder", "parent": "layer_data" },
+    { "id": "d3", "label": "上传文件存储", "shape": "cylinder", "parent": "layer_data" }
+  ],
+  "edges": []
+}

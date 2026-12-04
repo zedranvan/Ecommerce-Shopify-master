@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 44" width="140" height="44">
+  <!-- Togo-style pill background -->
+  <rect x="2" y="8" width="136" height="28" rx="14" fill="#F4E96E"/>
+  <!-- Eshop text - inline style so it works when loaded via img -->
+  <text x="70" y="27" text-anchor="middle" dominant-baseline="middle" fill="#333333" font-family="Arial, sans-serif" font-size="18" font-weight="700">Eshop</text>
+</svg>

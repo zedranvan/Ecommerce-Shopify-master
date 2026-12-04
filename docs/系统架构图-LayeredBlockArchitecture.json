@@ -1,0 +1,30 @@
+{
+  "diagramType": "LayeredBlockArchitecture",
+  "title": "多商户电商平台系统架构",
+  "nodes": [
+    { "id": "layer_app", "label": "应用层", "type": "layer" },
+    { "id": "app1", "label": "买家端界面", "parent": "layer_app", "shape": "rect" },
+    { "id": "app2", "label": "商家端界面", "parent": "layer_app", "shape": "rect" },
+    { "id": "app3", "label": "管理端界面", "parent": "layer_app", "shape": "rect" },
+    { "id": "app4", "label": "即时沟通界面", "parent": "layer_app", "shape": "rect" },
+
+    { "id": "layer_business", "label": "业务层", "type": "layer" },
+    { "id": "biz1", "label": "账号与权限", "parent": "layer_business", "shape": "rect" },
+    { "id": "biz2", "label": "店铺与商品", "parent": "layer_business", "shape": "rect" },
+    { "id": "biz3", "label": "购物车与下单", "parent": "layer_business", "shape": "rect" },
+    { "id": "biz4", "label": "支付与订单状态", "parent": "layer_business", "shape": "rect" },
+    { "id": "biz5", "label": "活动与优惠", "parent": "layer_business", "shape": "rect" },
+    { "id": "biz6", "label": "退款与退货", "parent": "layer_business", "shape": "rect" },
+    { "id": "biz7", "label": "消息与邮件通知", "parent": "layer_business", "shape": "rect" },
+    { "id": "biz8", "label": "文件上传与存储", "parent": "layer_business", "shape": "rect" },
+
+    { "id": "layer_data", "label": "数据层", "type": "layer" },
+    { "id": "data1", "label": "业务数据库", "parent": "layer_data", "shape": "cylinder" },
+
+    { "id": "layer_aggregation", "label": "数据汇聚层", "type": "layer" },
+    { "id": "agg1", "label": "商品与活动图片", "parent": "layer_aggregation", "shape": "cylinder" },
+    { "id": "agg2", "label": "支付渠道交互数据", "parent": "layer_aggregation", "shape": "cylinder" },
+    { "id": "agg3", "label": "实时消息通道", "parent": "layer_aggregation", "shape": "cylinder" }
+  ],
+  "edges": []
+}

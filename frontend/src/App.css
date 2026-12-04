@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* fonts - Poppins preloaded in index.html for lower CLS; swap to avoid FOIT */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap");
+
+* {
+  scroll-behavior: smooth;
+}
+body {
+  font-family:
+    "Poppins",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background: #f8fafc; /* slate-50 */
+  color: #1e293b; /* slate-800 */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+input,
+select {
+  outline: none;
+}
+.batch_heart {
+  background: tomato;
+  width: 15px;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  position: absolute;
+  right: -24%;
+  top: -9%;
+  cursor: pointer;
+}
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Premium DataGrid Styling System */
+.MuiDataGrid-root {
+  border: none !important;
+  font-family: "Poppins", sans-serif !important;
+  color: #1e293b !important; /* slate-800 */
+}
+
+.MuiDataGrid-columnHeaders {
+  background-color: #f8fafc !important; /* slate-50 */
+  border-bottom: 2px solid #f1f5f9 !important; /* slate-100 */
+  border-top: none !important;
+  border-radius: 12px 12px 0 0 !important;
+}
+
+.MuiDataGrid-columnHeaderTitle {
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  font-size: 11px !important;
+  color: #64748b !important; /* slate-500 */
+}
+
+.MuiDataGrid-cell {
+  border-bottom: 1px solid #f8fafc !important;
+  font-size: 14px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.MuiDataGrid-row:hover {
+  background-color: #f1f5f9 !important; /* slate-100 */
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.MuiDataGrid-footerContainer {
+  border-top: 1px solid #f1f5f9 !important;
+  background-color: #ffffff !important;
+  border-radius: 0 0 12px 12px !important;
+}
+
+/* Custom Scrollbar for DataGrid */
+.MuiDataGrid-window::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.MuiDataGrid-window::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.MuiDataGrid-window::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+.MuiDataGrid-window::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* DataGrid Icon Styling */
+.MuiDataGrid-root .MuiIconButton-root {
+  color: #64748b !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-menuIcon .MuiIconButton-root {
+  visibility: visible !important;
+  opacity: 0.3;
+}
+
+.MuiDataGrid-root .MuiDataGrid-menuIcon .MuiIconButton-root:hover {
+  opacity: 1;
+}

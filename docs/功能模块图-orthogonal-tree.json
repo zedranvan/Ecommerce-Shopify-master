@@ -1,0 +1,61 @@
+{
+  "layout": {
+    "type": "orthogonal-tree",
+    "direction": "TB",
+    "nodeSpacing": 20,
+    "levelSpacing": 50
+  },
+  "nodes": [
+    { "id": "root", "label": "多角色B2C电商平台", "shape": "rect", "style": { "border": "solid 1px black" } },
+
+    { "id": "m", "label": "商家（卖家）", "shape": "rect", "style": { "border": "solid 1px black" } },
+    { "id": "m1", "label": "工作台", "shape": "rect", "layout": "vertical" },
+    { "id": "m2", "label": "商品管理", "shape": "rect", "layout": "vertical" },
+    { "id": "m3", "label": "订单与售后", "shape": "rect", "layout": "vertical" },
+    { "id": "m4", "label": "活动与优惠", "shape": "rect", "layout": "vertical" },
+    { "id": "m5", "label": "资金提现", "shape": "rect", "layout": "vertical" },
+    { "id": "m6", "label": "店铺设置", "shape": "rect", "layout": "vertical" },
+
+    { "id": "a", "label": "管理员", "shape": "rect", "style": { "border": "solid 1px black" } },
+    { "id": "a1", "label": "管理首页", "shape": "rect", "layout": "vertical" },
+    { "id": "a2", "label": "用户管理", "shape": "rect", "layout": "vertical" },
+    { "id": "a3", "label": "商家管理", "shape": "rect", "layout": "vertical" },
+    { "id": "a4", "label": "商品管理", "shape": "rect", "layout": "vertical" },
+    { "id": "a5", "label": "订单管理", "shape": "rect", "layout": "vertical" },
+    { "id": "a6", "label": "活动管理", "shape": "rect", "layout": "vertical" },
+    { "id": "a7", "label": "提现审核", "shape": "rect", "layout": "vertical" },
+
+    { "id": "u", "label": "买家（用户）", "shape": "rect", "style": { "border": "solid 1px black" } },
+    { "id": "u1", "label": "首页", "shape": "rect", "layout": "vertical" },
+    { "id": "u2", "label": "商品浏览与选购", "shape": "rect", "layout": "vertical" },
+    { "id": "u3", "label": "购物车与支付", "shape": "rect", "layout": "vertical" },
+    { "id": "u4", "label": "订单与物流", "shape": "rect", "layout": "vertical" },
+    { "id": "u5", "label": "个人中心", "shape": "rect", "layout": "vertical" }
+  ],
+  "edges": [
+    { "source": "root", "target": "m", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "root", "target": "a", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "root", "target": "u", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+
+    { "source": "m", "target": "m1", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "m", "target": "m2", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "m", "target": "m3", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "m", "target": "m4", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "m", "target": "m5", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "m", "target": "m6", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+
+    { "source": "a", "target": "a1", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "a", "target": "a2", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "a", "target": "a3", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "a", "target": "a4", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "a", "target": "a5", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "a", "target": "a6", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "a", "target": "a7", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+
+    { "source": "u", "target": "u1", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "u", "target": "u2", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "u", "target": "u3", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "u", "target": "u4", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } },
+    { "source": "u", "target": "u5", "type": "polyline", "router": "orthogonal", "style": { "endArrow": true } }
+  ]
+}

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+socket/node_modules/
+
+# Build outputs
+frontend/build/
+dist/
+
+# Secrets & environment files
+.env
+backend/config/.env
+socket/.env
+frontend/.env
+
+# Uploads & logs
+backend/uploads/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Thesis drafts, Word/PDF docs, archives & temp folders (keep repo clean)
+/*.doc
+/*.docx
+/*.pdf
+/*.zip
+/*.html
+/*.txt
+/*毕设*.md
+/*毕业*.md
+/*论文*.md
+/*重塑*.md
+/*第二章*.md
+/*范嘉润*.md
+/开始.md
+word_template_tmp/
+screenshots_week6/
+.vscode/
+.DS_Store
